@@ -1,5 +1,11 @@
 class Solution:
     def minSetSize(self, arr: list[int]) -> int:
+
+        """
+        wow same thing as advent of code day1
+        
+        38 ms runtime beats 72%
+        """
         
         freqs = Counter(arr)
 
